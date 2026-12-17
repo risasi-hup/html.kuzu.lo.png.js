@@ -1,4 +1,4 @@
-<img width="32" height="32" alt="asm-icon-32" src="https://github.com/user-attachments/assets/cbf7aef8-aeff-4f3f-8fe8-d97b08c6fd83" />
+https://gateway.pinata.cloud/ipfs/bafkreidrr7f2volmwqe6hezpklj77xd7b432p673hj63bkkb6gigdv7ttu
 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" xmlns:c2pa="http://c2pa.org/manifest">
 <title>ASM</title>
 <circle cx="16" cy="16" r="16" fill="#140d06"/>
